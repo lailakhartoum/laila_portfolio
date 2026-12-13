@@ -55,10 +55,7 @@ function Experience() {
               className="relative pl-16 md:pl-24"
             >
 
-              {/* Timeline number */}
-              <div className="absolute left-0 top-0 flex h-10 w-10 items-center justify-center rounded-full border-2 border-purple-500 bg-[#111111] text-sm font-bold text-purple-400 md:left-3 md:h-12 md:w-12">
-                {experience.number}
-              </div>
+              
 
               {/* Experience Card */}
               <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition duration-300 hover:border-purple-500/60 hover:bg-white/[0.05] md:p-9">
