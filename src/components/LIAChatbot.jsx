@@ -60,6 +60,7 @@ function LIAChatbot() {
         },
       ]);
     } catch (error) {
+        console.error("LIA Error:", error);
       setMessages((prev) => [
         ...prev,
         {
