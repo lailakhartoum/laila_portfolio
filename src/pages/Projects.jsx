@@ -1,47 +1,42 @@
 
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 
 const projects = [
   {
     title: "Taghazout Market",
-    category: "E-commerce Website",
-    description:
-      "A web platform dedicated to showcasing and selling local products from the Taghazout region.",
     technologies: ["ReactJS", "Tailwind CSS", "Laravel", "MySQL"],
     images: [
       "/images/projects/taghazout/screen1.png",
       "/images/projects/taghazout/screen2.png",
       "/images/projects/taghazout/screen33.png",
     ],
+    translationKey: "taghazout",
   },
   {
     title: "Beauty Secret",
-    category: "E-commerce Website",
-    description:
-      "A beauty e-commerce website developed with WordPress, designed to showcase beauty products and provide users with a smooth and user-friendly online shopping experience.",
     technologies: ["WordPress", "E-commerce", "Web Design"],
     images: [
       "/images/projects/Beauty_secret/screen1.png",
       "/images/projects/Beauty_secret/screen2.png",
       "/images/projects/Beauty_secret/screen3.png",
     ],
+    translationKey: "beauty",
   },
   {
     title: "Bags App",
-    category: "UI/UX Design — Mobile Application",
-    description:
-      "Design of a mobile shopping application dedicated to bags, created using Figma. Focused on user interface and visual experience.",
     technologies: ["Figma", "UI Design", "Mobile Design"],
     images: [
       "/images/projects/Lamsaty/screen111.png",
       "/images/projects/Lamsaty/screen22.png",
-   
     ],
+    translationKey: "bags",
   },
 ];
 
 function Projects() {
   const [selectedImage, setSelectedImage] = useState(null);
+  const { t } = useTranslation();
 
   return (
     <section
@@ -53,22 +48,24 @@ function Projects() {
         {/* Page Header */}
         <div className="mb-16 text-center">
           <p className="mb-4 font-semibold tracking-widest text-purple-400">
-            MY WORK
+            {t("projects.subtitle")}
           </p>
 
           <h1 className="text-4xl font-extrabold md:text-6xl">
-            My <span className="text-purple-500">Projects</span>
+            {t("projects.heading")}{" "}
+            <span className="text-purple-500">
+              {t("projects.title")}
+            </span>
           </h1>
 
           <p className="mx-auto mt-5 max-w-2xl text-gray-400">
-            Here are some of the projects I have worked on during my
-            academic journey.
+            {t("projects.description")}
           </p>
         </div>
 
         {/* Projects List */}
         <div className="space-y-24">
-          {projects.map((project, index) => (
+          {projects.map((project) => (
             <article key={project.title}>
 
               {/* Project Information */}
@@ -77,8 +74,12 @@ function Projects() {
                   {project.title}
                 </h2>
 
+                <p className="mt-2 font-semibold text-purple-400">
+                  {t(`projects.items.${project.translationKey}.category`)}
+                </p>
+
                 <p className="mt-4 max-w-3xl leading-7 text-gray-400">
-                  {project.description}
+                  {t(`projects.items.${project.translationKey}.description`)}
                 </p>
 
                 {/* Technologies */}

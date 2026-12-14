@@ -1,28 +1,36 @@
 
+import { useTranslation } from "react-i18next";
+
 function Skills() {
+  const { t } = useTranslation();
+
   const categories = [
     {
-      title: "Programming Languages",
-      skills: ["C", "C++", "Java","Python", "JavaScript"],
+      title: t("skills.programming"),
+      skills: ["C", "C++", "Java", "Python", "JavaScript"],
     },
     {
-      title: "Web Development",
+      title: t("skills.web"),
       skills: ["HTML", "CSS", "PHP", "Laravel", "ReactJS", "Tailwind CSS"],
     },
-      {
-      title: "Mobile Development",
+    {
+      title: t("skills.mobile"),
       skills: ["Android", "Kotlin", "Android Studio"],
     },
     {
-      title: "Databases",
+      title: t("skills.databases"),
       skills: ["SQL", "MySQL", "SQL Server", "Oracle"],
     },
     {
-      title: "Data Analytics & AI",
-      skills: ["Data Analytics", "Artificial Intelligence", "Data Processing"],
+      title: t("skills.dataAI"),
+      skills: [
+        "Data Analytics",
+        "Artificial Intelligence",
+        "Data Processing",
+      ],
     },
     {
-      title: "UI/UX Design & Creativity",
+      title: t("skills.design"),
       skills: [
         "Figma",
         "UI Design",
@@ -34,7 +42,7 @@ function Skills() {
       ],
     },
     {
-      title: "Personal Skills",
+      title: t("skills.personal"),
       skills: [
         "Teamwork",
         "Group Collaboration",
@@ -51,15 +59,21 @@ function Skills() {
   ];
 
   return (
-    <section className="min-h-screen px-6 py-28 md:px-16" style={{ fontFamily: '"Time new roman", Times, serif' }}>
+    <section
+      className="min-h-screen px-6 py-28 md:px-16"
+      style={{ fontFamily: '"Times New Roman", Times, serif' }}
+    >
       <div className="mx-auto max-w-6xl">
 
         <p className="mb-4 text-center font-semibold tracking-widest text-purple-400">
-          WHAT I CAN DO
+          {t("skills.subtitle")}
         </p>
 
         <h2 className="mb-16 text-center text-4xl font-bold md:text-5xl">
-          My <span className="text-purple-500">Skills</span>
+          {t("skills.heading")}{" "}
+          <span className="text-purple-500">
+            {t("skills.title")}
+          </span>
         </h2>
 
         <div className="grid gap-8 md:grid-cols-2">

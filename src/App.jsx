@@ -7,6 +7,7 @@ import About from "./pages/About";
 import Skills from "./pages/Skills";
 import Projects from "./pages/Projects";
 import Experience from "./pages/Experience";
+import LIAChatbot from "./components/LIAChatbot";
 
 function App() {
   return (
@@ -23,6 +24,8 @@ function App() {
         </Routes>
 
         <Footer />
+        <LIAChatbot />
+
       </div>
     </BrowserRouter>
   );
