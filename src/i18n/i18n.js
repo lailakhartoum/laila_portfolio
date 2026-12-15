@@ -16,13 +16,13 @@ const resources = {
             },
             home: {
                 greeting: "Hi, I'm Laila Khartoum",
-                role: "Computer Science Graduate | Data Analytics & Artificial Intelligence",
+                role: "Data Analytics & Artificial Intelligence Graduate | Computer Engineering",
                 description: "Passionate about web development, data analytics and artificial intelligence.",
                 button: "View My Projects"
             },
             about: {
                 subtitle: "GET TO KNOW ME",
-                role: "Computer Science Graduate | Data Analytics & Artificial Intelligence",
+                role: "Artificial Intelligence & Data Science Developer",
                 paragraph1: "I am a graduate in Data Analytics and Artificial Intelligence, with an academic background in Computer Engineering.",
                 paragraph2: "I am passionate about web development, programming, data analysis, Machine Learning, and new technologies. I enjoy learning, solving problems, and creating useful digital solutions..",
                 location: "Agadir/Morocco",
@@ -108,7 +108,7 @@ const resources = {
             },
             home: {
                 greeting: "Bonjour, je suis Laila Khartoum",
-                role: "Diplômée en Génie Informatique | Analyse de Données & Intelligence Artificielle",
+                role: "Développeuse en Intelligence Artificielle & Data Science",
                 description: "Passionnée par le développement web, l'analyse des données et l'intelligence artificielle.",
                 button: "Voir mes projets"
             },
