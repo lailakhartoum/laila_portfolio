@@ -114,7 +114,7 @@ const resources = {
             },
             about: {
                 subtitle: "FAISONS CONNAISSANCE",
-                role: "Diplômée en Génie Informatique | Analyse de Données & Intelligence Artificielle",
+                role: "Développeuse en Intelligence Artificielle & Data Science",
                 paragraph1: "Je suis diplômée en Analyse de Données et Intelligence Artificielle, avec une formation antérieure en Génie Informatique.",
                 paragraph2: "Je suis passionnée par le développement web, la programmation, l'analyse de données, le Machine Learning et les nouvelles technologies. J'aime apprendre, résoudre des problèmes et concevoir des solutions numériques utiles..",
                 location: "Agadir/Maroc",
