@@ -21,7 +21,7 @@ const resources = {
                 button: "View My Projects"
             },
             about: {
-                subtitle: "GET TO KNOW ME",
+                subtitle: "✦ Open to Opportunities in AI & Data | Industry & R&D",
                 role: "Artificial Intelligence & Data Science Developer",
                 paragraph1: "I am a graduate in Data Analytics and Artificial Intelligence, with an academic background in Computer Engineering.",
                 paragraph2: "I am passionate about web development, programming, data analysis, Machine Learning, and new technologies. I enjoy learning, solving problems, and creating useful digital solutions..",
@@ -113,7 +113,7 @@ const resources = {
                 button: "Voir mes projets"
             },
             about: {
-                subtitle: "FAISONS CONNAISSANCE",
+                subtitle: "✦ Disponible pour des opportunités en IA & Data | Industrie & R&D ",
                 role: "Développeuse en Intelligence Artificielle & Data Science",
                 paragraph1: "Je suis diplômée en Analyse de Données et Intelligence Artificielle, avec une formation antérieure en Génie Informatique.",
                 paragraph2: "Je suis passionnée par le développement web, la programmation, l'analyse de données, le Machine Learning et les nouvelles technologies. J'aime apprendre, résoudre des problèmes et concevoir des solutions numériques utiles..",
