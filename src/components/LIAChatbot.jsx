@@ -10,7 +10,7 @@ function LIAChatbot() {
     {
       role: "assistant",
       content:
-        "Hello! 👋 I'm LIA, Laila's intelligent assistant. How can I help you discover her portfolio?",
+        "Bonjour ! Je suis LIA, l’assistante intelligente du portfolio de Laila Khartoum. Je suis là pour vous faire découvrir son parcours, ses compétences et ses projets. Que souhaitez-vous découvrir aujourd’hui ? ",
     },
   ]);
 
@@ -66,7 +66,7 @@ function LIAChatbot() {
         {
           role: "assistant",
           content:
-            "Sorry! I couldn't connect right now. Please try again.",
+            "Désolée ! Je n’ai pas pu me connecter pour le moment. Veuillez réessayer.",
         },
       ]);
 
@@ -86,16 +86,15 @@ function LIAChatbot() {
           <div className="flex items-center justify-between bg-gradient-to-r from-purple-700 to-violet-600 p-4">
             <div className="flex items-center gap-3">
               <div className="flex h-11 w-11 items-center justify-center rounded-full bg-white/20 text-2xl">
-                🤖
+                ✧
               </div>
 
               <div>
                 <h3 className="font-bold text-white">
-                  LIA Assistant
+                  LIA Assistant - Portfolio Laila
                 </h3>
                 <p className="text-xs text-purple-100">
-                  Laila Intelligent Assistant
-                </p>
+                        EN LIGNE • ASSISTANTE IA                </p>
               </div>
             </div>
 
@@ -125,7 +124,7 @@ function LIAChatbot() {
 
             {loading && (
               <div className="self-start rounded-2xl bg-[#292231] p-3 text-sm text-purple-300">
-                LIA is thinking...
+                LIA réfléchit...
               </div>
             )}
           </div>
@@ -139,7 +138,7 @@ function LIAChatbot() {
               type="text"
               value={message}
               onChange={(e) => setMessage(e.target.value)}
-              placeholder="Type your message..."
+              placeholder="Écrivez votre message..."
               disabled={loading}
               className="min-w-0 flex-1 rounded-full border border-purple-500/30 bg-[#292231] px-4 py-3 text-sm text-white outline-none placeholder:text-gray-400 focus:border-purple-500"
             />
@@ -163,7 +162,7 @@ function LIAChatbot() {
           className="flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-r from-purple-600 to-violet-500 text-3xl text-white shadow-lg shadow-purple-900/40 transition duration-300 hover:scale-110"
           aria-label="Open LIA chatbot"
         >
-          {isOpen ? "✕" : "🤖"}
+          {isOpen ? "✕" : "✧"}
         </button>
       </div>
 
