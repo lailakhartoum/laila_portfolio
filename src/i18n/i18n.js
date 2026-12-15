@@ -16,15 +16,15 @@ const resources = {
             },
             home: {
                 greeting: "Hi, I'm Laila Khartoum",
-                role: "Web Developer | Data & AI Enthusiast",
+                role: "Computer Science Graduate | Data Analytics & Artificial Intelligence",
                 description: "Passionate about web development, data analytics and artificial intelligence.",
                 button: "View My Projects"
             },
             about: {
                 subtitle: "GET TO KNOW ME",
-                role: "Computer Science Graduate | Data Analytics & AI",
-                paragraph1: "I am a computer science graduate with an academic background in Data Analytics and Artificial Intelligence.",
-                paragraph2: "I am passionate about web development, programming, data analysis and new technologies. I enjoy learning, solving problems and creating useful digital solutions.",
+                role: "Computer Science Graduate | Data Analytics & Artificial Intelligence",
+                paragraph1: "I am a graduate in Data Analytics and Artificial Intelligence, with an academic background in Computer Engineering.",
+                paragraph2: "I am passionate about web development, programming, data analysis, Machine Learning, and new technologies. I enjoy learning, solving problems, and creating useful digital solutions..",
                 location: "Agadir/Morocco",
                 languages: ["Arabic", "French", "English", "German"],
                 studies: "My Studies",
@@ -108,15 +108,15 @@ const resources = {
             },
             home: {
                 greeting: "Bonjour, je suis Laila Khartoum",
-                role: "Développeuse Web | Passionnée par la Data et l'IA",
+                role: "Diplômée en Génie Informatique | Analyse de Données & Intelligence Artificielle",
                 description: "Passionnée par le développement web, l'analyse des données et l'intelligence artificielle.",
                 button: "Voir mes projets"
             },
             about: {
                 subtitle: "FAISONS CONNAISSANCE",
-                role: "Diplômée en Génie Informatique | Data Analytics & IA",
-                paragraph1: "Je suis diplômée en informatique, avec une formation en Analytique des Données et Intelligence Artificielle.",
-                paragraph2: "Je suis passionnée par le développement web, la programmation, l'analyse des données et les nouvelles technologies. J'aime apprendre, résoudre des problèmes et créer des solutions numériques utiles.",
+                role: "Diplômée en Génie Informatique | Analyse de Données & Intelligence Artificielle",
+                paragraph1: "Je suis diplômée en Analyse de Données et Intelligence Artificielle, avec une formation antérieure en Génie Informatique.",
+                paragraph2: "Je suis passionnée par le développement web, la programmation, l'analyse de données, le Machine Learning et les nouvelles technologies. J'aime apprendre, résoudre des problèmes et concevoir des solutions numériques utiles..",
                 location: "Agadir/Maroc",
                 languages: ["Arabe", "Français", "Anglais", "Allemand"],
                 studies: "Mon parcours académique",
