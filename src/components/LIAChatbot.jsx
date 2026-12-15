@@ -86,7 +86,7 @@ function LIAChatbot() {
           <div className="flex items-center justify-between bg-gradient-to-r from-purple-700 to-violet-600 p-4">
             <div className="flex items-center gap-3">
               <div className="flex h-11 w-11 items-center justify-center rounded-full bg-white/20 text-2xl">
-                ✧ ASSISTANT IA KHARTOUM
+                ✧ 
               </div>
 
               <div>
