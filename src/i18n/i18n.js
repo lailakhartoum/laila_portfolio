@@ -47,6 +47,11 @@ const resources = {
                 dataAI: "Data Analytics & AI",
                 design: "UI/UX Design & Creativity",
                 personal: "Personal Skills",
+                
+                dataAI: "Data Analytics & AI",
+                dataAnalytics: "Data Analytics",
+                artificialIntelligence: "Artificial Intelligence",
+                dataProcessing: "Data Processing",
 
                 uiDesign: "UI Design",
                 uxDesign: "UX Design",
@@ -161,6 +166,11 @@ const resources = {
                 design: "Design UI/UX & Créativité",
                 personal: "Compétences personnelles",
 
+                dataAI: "Analyse des Données & Intelligence Artificielle",
+                dataAnalytics: "Analyse des données",
+                artificialIntelligence: "Intelligence artificielle",
+                dataProcessing: "Traitement des données",
+                                
                 uiDesign: "Design d'interface utilisateur",
                 uxDesign: "Expérience utilisateur",
                 prototyping: "Prototypage",
