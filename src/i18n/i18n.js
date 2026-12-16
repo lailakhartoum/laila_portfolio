@@ -35,6 +35,7 @@ const resources = {
                 bac: "Baccalaureate in Physical Sciences",
                 school: "Lycée Ibn Zohr – Agadir"
             },
+
             skills: {
                 subtitle: "WHAT I CAN DO",
                 heading: "My",
@@ -45,8 +46,27 @@ const resources = {
                 databases: "Databases",
                 dataAI: "Data Analytics & AI",
                 design: "UI/UX Design & Creativity",
-                personal: "Personal Skills"
+                personal: "Personal Skills",
+
+                uiDesign: "UI Design",
+                uxDesign: "UX Design",
+                prototyping: "Prototyping",
+                digitalDesign: "Digital Design",
+                drawing: "Drawing",
+                creativity: "Creativity",
+
+                teamwork: "Teamwork",
+                groupCollaboration: "Group Collaboration",
+                communication: "Communication",
+                problemSolving: "Problem Solving",
+                adaptability: "Adaptability",
+                timeManagement: "Time Management",
+                organization: "Organization",
+                selfLearning: "Self-Learning",
+                perseverance: "Perseverance",
+                attentionToDetail: "Attention to Detail"
             },
+
             projects: {
                 subtitle: "MY WORK",
                 heading: "My",
@@ -73,24 +93,24 @@ const resources = {
                 button: "Send Message"
             },
             experience: {
-  subtitle: "MY JOURNEY",
-  heading: "Professional",
-  title: "Experience",
-  description: "My internships and professional experiences that helped me develop my technical and personal skills.",
-  type: "Internship",
+                subtitle: "MY JOURNEY",
+                heading: "Professional",
+                title: "Experience",
+                description: "My internships and professional experiences that helped me develop my technical and personal skills.",
+                type: "Internship",
 
-  items: {
-    inticsolutions: {
-      position: "Final Year Internship",
-      description: "Participated in a final-year internship focused on web development and the implementation of a digital project. Collaborated with a team to develop an e-commerce platform called Taghazout Market."
-    },
+                items: {
+                    inticsolutions: {
+                        position: "Final Year Internship",
+                        description: "Participated in a final-year internship focused on web development and the implementation of a digital project. Collaborated with a team to develop an e-commerce platform called Taghazout Market."
+                    },
 
-    smartSoluce: {
-      position: "Observation Internship",
-      description: "Discovered the professional environment and gained an introduction to web development, WordPress and digital content creation."
-    }
-  }
-},
+                    smartSoluce: {
+                        position: "Observation Internship",
+                        description: "Discovered the professional environment and gained an introduction to web development, WordPress and digital content creation."
+                    }
+                }
+            },
 
         }
     },
@@ -128,6 +148,7 @@ const resources = {
                 school: "Lycée Ibn Zohr – Agadir"
             },
 
+
             skills: {
                 subtitle: "CE QUE JE SAIS FAIRE",
                 heading: "Mes",
@@ -138,8 +159,27 @@ const resources = {
                 databases: "Bases de données",
                 dataAI: "Analyse des Données & Intelligence Artificielle",
                 design: "Design UI/UX & Créativité",
-                personal: "Compétences personnelles"
+                personal: "Compétences personnelles",
+
+                uiDesign: "Design d'interface utilisateur",
+                uxDesign: "Expérience utilisateur",
+                prototyping: "Prototypage",
+                digitalDesign: "Design numérique",
+                drawing: "Dessin",
+                creativity: "Créativité",
+
+                teamwork: "Travail d'équipe",
+                groupCollaboration: "Collaboration en groupe",
+                communication: "Communication",
+                problemSolving: "Résolution de problèmes",
+                adaptability: "Adaptabilité",
+                timeManagement: "Gestion du temps",
+                organization: "Organisation",
+                selfLearning: "Autonomie et autoformation",
+                perseverance: "Persévérance",
+                attentionToDetail: "Sens du détail"
             },
+
             projects: {
                 subtitle: "MES RÉALISATIONS",
                 heading: "Mes",
@@ -166,25 +206,25 @@ const resources = {
                 button: "Envoyer un message"
             },
             experience: {
-  subtitle: "MON PARCOURS",
-  heading: "Expérience",
-  title: "Professionnelle",
-  description: "Mes stages et expériences professionnelles m'ont permis de développer mes compétences techniques et personnelles.",
-  type: "Stage",
+                subtitle: "MON PARCOURS",
+                heading: "Expérience",
+                title: "Professionnelle",
+                description: "Mes stages et expériences professionnelles m'ont permis de développer mes compétences techniques et personnelles.",
+                type: "Stage",
 
-  items: {
-    inticsolutions: {
-      position: "Stage de fin d'études",
-      description: "Participation à un stage de fin d'études axé sur le développement web et la réalisation d'un projet numérique. Collaboration avec une équipe pour développer une plateforme e-commerce appelée Taghazout Market."
-    },
+                items: {
+                    inticsolutions: {
+                        position: "Stage de fin d'études",
+                        description: "Participation à un stage de fin d'études axé sur le développement web et la réalisation d'un projet numérique. Collaboration avec une équipe pour développer une plateforme e-commerce appelée Taghazout Market."
+                    },
 
-    smartSoluce: {
-      position: "Stage d'observation",
-      description: "Découverte du milieu professionnel et initiation au développement web, à WordPress et à la création de contenu numérique."
-    }
-  }
-},
-            
+                    smartSoluce: {
+                        position: "Stage d'observation",
+                        description: "Découverte du milieu professionnel et initiation au développement web, à WordPress et à la création de contenu numérique."
+                    }
+                }
+            },
+
         }
     },
 };
