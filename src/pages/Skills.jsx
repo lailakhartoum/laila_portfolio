@@ -24,36 +24,36 @@ function Skills() {
     {
       title: t("skills.dataAI"),
       skills: [
-        "Data Analytics",
-        "Artificial Intelligence",
-        "Data Processing",
+        t("skills.dataAnalytics"),
+        t("skills.artificialIntelligence"),
+        t("skills.dataProcessing"),
       ],
     },
     {
       title: t("skills.design"),
       skills: [
         "Figma",
-        "UI Design",
-        "UX Design",
-        "Prototyping",
-        "Digital Design",
-        "Drawing",
-        "Creativity",
+        t("skills.uiDesign"),
+        t("skills.uxDesign"),
+        t("skills.prototyping"),
+        t("skills.digitalDesign"),
+        t("skills.drawing"),
+        t("skills.creativity"),
       ],
     },
     {
       title: t("skills.personal"),
       skills: [
-        "Teamwork",
-        "Group Collaboration",
-        "Communication",
-        "Problem Solving",
-        "Adaptability",
-        "Time Management",
-        "Organization",
-        "Self-Learning",
-        "Perseverance",
-        "Attention to Detail",
+        t("skills.teamwork"),
+        t("skills.groupCollaboration"),
+        t("skills.communication"),
+        t("skills.problemSolving"),
+        t("skills.adaptability"),
+        t("skills.timeManagement"),
+        t("skills.organization"),
+        t("skills.selfLearning"),
+        t("skills.perseverance"),
+        t("skills.attentionToDetail"),
       ],
     },
   ];
@@ -64,7 +64,6 @@ function Skills() {
       style={{ fontFamily: '"Times New Roman", Times, serif' }}
     >
       <div className="mx-auto max-w-6xl">
-
         <p className="mb-4 text-center font-semibold tracking-widest text-purple-400">
           {t("skills.subtitle")}
         </p>
@@ -99,7 +98,6 @@ function Skills() {
             </div>
           ))}
         </div>
-
       </div>
     </section>
   );
