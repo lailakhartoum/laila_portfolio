@@ -44,10 +44,9 @@ const resources = {
                 web: "Web Development",
                 mobile: "Mobile Development",
                 databases: "Databases",
-                dataAI: "Data Analytics & AI",
                 design: "UI/UX Design & Creativity",
                 personal: "Personal Skills",
-                
+
                 dataAI: "Data Analytics & AI",
                 dataAnalytics: "Data Analytics",
                 artificialIntelligence: "Artificial Intelligence",
@@ -162,7 +161,6 @@ const resources = {
                 web: "Développement Web",
                 mobile: "Développement Mobile",
                 databases: "Bases de données",
-                dataAI: "Analyse des Données & Intelligence Artificielle",
                 design: "Design UI/UX & Créativité",
                 personal: "Compétences personnelles",
 
