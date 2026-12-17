@@ -89,6 +89,10 @@ const resources = {
                     bags: {
                         category: "UI/UX Design — Mobile Application",
                         description: "Design of a mobile shopping application dedicated to bags, created using Figma. Focused on user interface and visual experience."
+                    },
+                      lela: {
+                        category: "UI/UX Design — Mobile Application",
+                        description: "Design of a modern mobile shopping application for fashion accessories, including bags, jewelry, watches, and sunglasses. Created using Figma, with a focus on user interface (UI) and user experience (UX)."
                     }
                 }
             },
@@ -206,7 +210,12 @@ const resources = {
                     bags: {
                         category: "Design UI/UX — Application Mobile",
                         description: "Conception d'une application mobile de shopping dédiée aux sacs, réalisée avec Figma. Le projet met l'accent sur l'interface utilisateur et l'expérience visuelle."
+                    },
+                    lela: {
+                        category: "Design UI/UX — Application Mobile",
+                        description: "Conception d'une application mobile moderne dédiée au shopping d'accessoires de mode, notamment les sacs, les bijoux, les montres et les lunettes de soleil. Réalisée avec Figma, avec un accent particulier sur l'interface utilisateur (UI) et l'expérience utilisateur (UX)."
                     }
+
                 }
             },
             contact: {

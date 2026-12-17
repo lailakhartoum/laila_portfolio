@@ -27,8 +27,22 @@ const projects = [
     title: "Bags App",
     technologies: ["Figma", "UI Design", "Mobile Design"],
     images: [
-      "/images/projects/Lamsaty/screen111.png",
-      "/images/projects/Lamsaty/screen22.png",
+      "/images/projects/Lamsaty/LAMSATY11.PNG",
+      "/images/projects/Lamsaty/LAMSATY22.PNG",
+       "/images/projects/Lamsaty/LAMSATY33.PNG",
+    ],
+    translationKey: "bags",
+  },
+    {
+    title: "LELA Accessories",
+    technologies: ["Figma", "UI Design", "Mobile Design"],
+    images: [
+      "/images/projects/LELA/LELA1.PNG",
+      "/images/projects/LELA/LELA22.PNG",
+       "/images/projects/LELA/LELA33.PNG",
+             "/images/projects/LELA/LELA44.PNG",
+       "/images/projects/LELA/LELA55.PNG",
+           
     ],
     translationKey: "bags",
   },
