@@ -24,7 +24,7 @@ const projects = [
     translationKey: "beauty",
   },
   {
-    title: "Bags App",
+    title: "Lamsaty",
     technologies: ["Figma", "UI Design", "Mobile Design"],
     images: [
       "/images/projects/Lamsaty/LAMSATY11.PNG",
@@ -136,18 +136,18 @@ function Projects() {
       </div>
 
       {/* Image Zoom */}
-      {selectedImage && (
-        <div
-          onClick={() => setSelectedImage(null)}
-          className="fixed inset-0 z-[100] flex cursor-zoom-out items-center justify-center bg-black/95 p-4"
-        >
-          <img
-            src={selectedImage}
-            alt="Zoomed screenshot"
-            className="max-h-[90vh] max-w-[95vw] rounded-xl object-contain"
-          />
-        </div>
-      )}
+    {selectedImage && (
+  <div
+    onClick={() => setSelectedImage(null)}
+    className="fixed inset-0 z-[100] flex cursor-zoom-out items-center justify-center bg-black/95 p-2"
+  >
+    <img
+      src={selectedImage}
+      alt="Zoomed screenshot"
+      className="h-auto w-auto max-h-[96vh] max-w-[98vw] rounded-xl object-contain"
+    />
+  </div>
+)}
 
     </section>
   );
