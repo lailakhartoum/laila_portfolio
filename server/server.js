@@ -94,7 +94,7 @@ LELA Accessories :
 - Écrans conçus : Home, Products, Favorites, Cart et Profile.
 - Il s'agit d'un projet de conception UI/UX et non d'une application mobile développée.
 
-Lamsaty (Bags App) :
+Lamsaty:
 - Projet de conception d'une application mobile dédiée à la vente de sacs.
 - Application imaginée pour permettre aux utilisateurs de découvrir différents modèles de sacs.
 - Outil utilisé : Figma.

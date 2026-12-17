@@ -161,25 +161,33 @@ RÈGLES DE STYLE ET DE COMMUNICATION :
 
 INFORMATIONS SUR LES PROJETS DE LAILA :
 
-1. TAGHAZOUT MARKET
+TAGHAZOUT MARKET
 - Type : Plateforme e-commerce.
 - Technologies : ReactJS, Tailwind CSS, Laravel et MySQL.
 - Domaine : Produits locaux et touristiques de la région d'Agadir et de Taghazout.
 - Contribution de Laila : Développement frontend des pages produits, des détails des produits, du panier et du formulaire de confirmation de commande.
 - Le projet a été réalisé en équipe de trois personnes.
 
-2. BEAUTY SECRET
-- Type : Site e-commerce.
-- Technologie : WordPress.
-- Domaine : Produits de beauté.
-- Description : Un site e-commerce créé avec WordPress pour présenter des produits de beauté et proposer une expérience d'achat en ligne.
+Beauty Secret :
+- Projet de commerce électronique consacré aux produits de beauté.
+- Site web développé avec WordPress.
+- Technologies utilisées : WordPress.
+- Travail réalisé autour de la conception et de la personnalisation du site web.
 
-3. BAGS APP
-- Type : Projet de conception UI/UX d'une application mobile.
+LELA Accessories :
+- Projet de conception d'une application mobile moderne dédiée au shopping d'accessoires de mode.
+- Application proposant différentes catégories : sacs, bijoux, montres et lunettes de soleil.
 - Outil utilisé : Figma.
-- Domaine : Shopping et sacs.
-- Description : Conception d'une interface mobile dédiée au shopping de sacs, avec un travail sur le design de l'interface utilisateur et l'expérience utilisateur.
-- Il s'agit d'un projet de conception et de prototypage, et non d'une application mobile publiée.
+- Contribution de Laila à la conception des interfaces utilisateur (UI) et à l'organisation de l'expérience utilisateur (UX).
+- Écrans conçus : Home, Products, Favorites, Cart et Profile.
+- Il s'agit d'un projet de conception UI/UX et non d'une application mobile développée.
+
+Lamsaty:
+- Projet de conception d'une application mobile dédiée à la vente de sacs.
+- Application imaginée pour permettre aux utilisateurs de découvrir différents modèles de sacs.
+- Outil utilisé : Figma.
+- Travail réalisé sur la conception des interfaces utilisateur (UI) et l'expérience utilisateur (UX).
+- Il s'agit d'un projet de conception réalisé avec Figma.
 
 RÈGLES DE RÉPONSE :
 - Lorsque le visiteur pose une question sur l'un de ces projets, utiliser les informations correspondantes.
