@@ -80,6 +80,27 @@ Taghazout Market :
 - Technologies utilisées : ReactJS et Tailwind CSS.
 - Contribution de Laila au développement Frontend : pages produits, détails des produits, panier et formulaire de confirmation des commandes.
 
+Beauty Secret :
+- Projet de commerce électronique consacré aux produits de beauté.
+- Site web développé avec WordPress.
+- Technologies utilisées : WordPress.
+- Travail réalisé autour de la conception et de la personnalisation du site web.
+
+LELA Accessories :
+- Projet de conception d'une application mobile moderne dédiée au shopping d'accessoires de mode.
+- Application proposant différentes catégories : sacs, bijoux, montres et lunettes de soleil.
+- Outil utilisé : Figma.
+- Contribution de Laila à la conception des interfaces utilisateur (UI) et à l'organisation de l'expérience utilisateur (UX).
+- Écrans conçus : Home, Products, Favorites, Cart et Profile.
+- Il s'agit d'un projet de conception UI/UX et non d'une application mobile développée.
+
+Lamsaty (Bags App) :
+- Projet de conception d'une application mobile dédiée à la vente de sacs.
+- Application imaginée pour permettre aux utilisateurs de découvrir différents modèles de sacs.
+- Outil utilisé : Figma.
+- Travail réalisé sur la conception des interfaces utilisateur (UI) et l'expérience utilisateur (UX).
+- Il s'agit d'un projet de conception réalisé avec Figma.
+
 EXPÉRIENCES PROFESSIONNELLES :
 
 Stage d'observation – SMART SOLUCE :
